@@ -8,8 +8,8 @@ Table of Contents
 * 2 [Test Scenario breakdown](#2-test-scenario-breakdown)
   * 2.1 [Scenario Overview](#21-scenario-overview)
 * 3 [Gatling Report](#3-gatling-report)
-  * 3.1 [Global](#32-global)
-  * 3.2 [Details](#33-details)
+  * 3.1 [Global](#31-global)
+  * 3.2 [Details](#32-details)
 
 ## 1. Introduction  
 
