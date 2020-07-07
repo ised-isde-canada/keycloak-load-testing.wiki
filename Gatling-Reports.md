@@ -52,6 +52,6 @@ The remainder of the sections on the Global Information page display the informa
 
 ### 3.2 Details
 
-
+Under this tab, the report details the information found on the Global Information page by HTTP request made during the test. From this we can easily identify which of the requests had the highest max response time and mean.
 
 
