@@ -18,6 +18,8 @@ The goal of this document is to explain the results produced by gatling followin
 
 ## 2. Test Scenario Breakdown
 
+_NOTE : The default gatling report settings determine a failed request as a request taking longer than 1200 ms to execute._
+
 ### 2.1 Scenario Overview
 This test runs a total of six (6) HTTP requests to the kc-demo server:
 1. _First unauthenticated request_ : Simple verification of the link to the test realm in kc-demo. 
@@ -36,7 +38,7 @@ There are a total of 7 sections on the main page of the report.
 
 > i. Global information 
 
-In this section we see the graph on the left shows the total number of users that were active throughout the execution of the test scenario and separates the number of requests made by the time they took to complete. _NOTE : the settings used to obtain this report remained the same as the default gatling settings. These time brackets are configurable._ 
+In this section we see the graph on the left shows the total number of users that were active throughout the execution of the test scenario and separates the number of requests made by the time they took to complete. _NOTE : The settings used to obtain this report remained the same as the default gatling settings. These time brackets are configurable._ 
 
 The graph on the right shows the number of users per HTTP requests. As was mentioned above, this test scenario was composed of 6 different HTTP requests. From this graph we see that the number of users set for this test was 250. 
 
